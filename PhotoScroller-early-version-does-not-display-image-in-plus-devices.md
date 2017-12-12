@@ -1,0 +1,2 @@
+PhotoScroller early version, i.e. V 1.1, does not display the tiling image in plus-devices, such as in iPhone 6 Plus. It works perfectly with non-plus devices, as tested utilising Xcode 9.
+Does anyone is aware of a simple fix allowing PhotoScroller V 1.1 code to work with plus-devices. Thanks.
